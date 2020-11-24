@@ -23,7 +23,6 @@ Note: mtools is connected after tstudio (filterscripts tstudio mtools)
 * Now you are open mtools main menu.
 * Next, select items depending on what do you want to do.
 * At the first start, it is recommended to go to the settings and set the options convenient for you
->Options are not saved in the demo version!
 
 ### Rcon
 To make mtools only rcon available, create an empty rcon.txt test file in _/scriptfiles/mtools_
