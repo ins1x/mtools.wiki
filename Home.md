@@ -2,7 +2,7 @@
 ![logo](https://github.com/ins1xpub/mtools/blob/master/img/logo_mtools.png)
 
 # Installation:
-* Install latest Texture Studio
+* Install latest version *[Texture Studio](https://vk.com/tip_mapper?w=page-89889560_49251374)*
 * Copy the mtools.amx file to the filterscripts folder
 * Create /scriptfiles/mtools folder
 * Open the server.cfg file in any editor and add mtools to filtescripts.
