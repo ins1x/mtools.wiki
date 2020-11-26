@@ -25,14 +25,18 @@ Type /cmds to show list of available commands
 
 ## Vehicle commands:
 * /v [modelid]- spawn new test vehicle 
-* /veh - vehicle settings menu
+* /av- vehicle settings menu
 * /vae - vehicle attach editor
 * /flip - put the transport on wheels
-* /fix - repair vehicle
+* /fix /vehrepair - repair vehicle
+* /lights - turn on/off ligths
+* /wheels - wheels selection
 
 ## Camera commands:
 * /cam - open cam settings menu
 * /fixcam - restore default camera position
 * /flymode - camera flight mode
-* /camera - take camera
-
+* /camera - take a photocamera
+* /firstperson - switch to first person view
+* /fixcam - fix the camera in one position
+* /retcam - returns the default position of the camera
