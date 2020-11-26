@@ -33,6 +33,8 @@ Type /cmds to show list of available commands
 * /fix /vehrepair - repair vehicle
 * /lights - turn on/off ligths
 * /wheels - wheels selection
+* /vehcolor [color1] [color2] - change vehicle color
+* /removepainjob - remove current vehicle paintjob
 
 ## Camera commands:
 * /cam - open cam settings menu
