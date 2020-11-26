@@ -12,6 +12,8 @@ Type /cmds to show list of available commands
 
 ## Editor commands:
 * /map - open map edit dialog
+* /new - open new item dialog
+* /edit - open edit dialog
 * /oadd /newobj - create new object
 * /rot [rx] [ry] [rz] - rotate object
 * /pos [ox] [oy] [oz] - set object position
