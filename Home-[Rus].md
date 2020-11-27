@@ -1,4 +1,4 @@
-** Добро пожаловать mtools wiki!**
+**Добро пожаловать mtools wiki!**
 ![logo](https://github.com/ins1xpub/mtools/blob/master/img/logo_mtools.png)
 
 # Установка:
@@ -12,7 +12,7 @@
 filterscripts tstudio mtools
 plugins crashdetect sscanf streamer filemanager
 ```
-Note: Подключайте mtools после tstudio (`filterscripts tstudio mtools`)
+Примечание: Подключайте mtools после tstudio (`filterscripts tstudio mtools`)
 
 ### Требования
 * SA:MP 0.3.7 R2 server либо выше (DL не поддерживается)
