@@ -19,11 +19,11 @@ Note: mtools is connected after tstudio (filterscripts tstudio mtools)
 > Support for the new streamer version 2.9.4 will be added later.
 
 # How to use:
-* Run Texture Studio
-* Once you get them, press <ALT> key or type /mtools command.
-* Now you are open mtools main menu.
-* Next, select items depending on what do you want to do.
-* At the first start, it is recommended to go to the settings and set the options convenient for you
+* Run Texture Studio via samp-server.exe
+* In samp client add server localhost: 7777
+* Connect to the server.
+* After loading, press <ALT> or type /mtools to open the main menu
+* At the first start, recommended open settings section, and configure mtools for yourself
 
 ### Commands
 [List of available commands](https://github.com/ins1x/mtools/wiki/Commands)
