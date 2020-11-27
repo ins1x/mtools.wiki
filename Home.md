@@ -3,7 +3,7 @@
 
 # Installation:
 * Install latest version *[Texture Studio](https://vk.com/tip_mapper?w=page-89889560_49251374)*
-* Copy the mtools.amx file to the filterscripts folder
+* Copy the [mtools.amx](https://github.com/ins1x/mtools/tree/master/mtools-demo) file to the filterscripts folder
 * Create /scriptfiles/mtools folder
 * Open the server.cfg file in any editor and add mtools to filtescripts.
 ```
