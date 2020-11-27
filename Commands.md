@@ -17,6 +17,8 @@ Type /cmds to show list of available commands
 * /oadd /newobj - create new object
 * /rot [rx] [ry] [rz] - rotate object
 * /pos [ox] [oy] [oz] - set object position
+* /nearest - show the nearest object
+* /mapinfo - load info about map from db file
 
 ## Special commands:
 * /jetpack /jp - take jetpack
