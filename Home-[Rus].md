@@ -3,7 +3,7 @@
 ![logo](https://github.com/ins1xpub/mtools/blob/master/img/rusmenu_preview.jpg)
 # Установка:
 * Установите последнюю версию *[Texture Studio](https://vk.com/tip_mapper?w=page-89889560_49251374)*
-* Скопируйте mtools.amx в папку filterscripts
+* Скопируйте [mtools.amx](https://github.com/ins1x/mtools/tree/master/mtools-demo) в папку filterscripts
 * Создайте папку /scriptfiles/mtools
 * Откройте в любом редакторе файл server.cfg и допишите в `filtescripts mtools`
 >Примечание: mtools подключается после tstudio (filterscripts tstudio mtools)
