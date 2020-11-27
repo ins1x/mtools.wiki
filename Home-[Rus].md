@@ -1,6 +1,6 @@
 **Добро пожаловать mtools wiki!**
 ![logo](https://github.com/ins1xpub/mtools/blob/master/img/logo_mtools.png)
-
+![logo](https://github.com/ins1xpub/mtools/blob/master/img/rusmenu_preview.jpg)
 # Установка:
 * Установите последнюю версию *[Texture Studio](https://vk.com/tip_mapper?w=page-89889560_49251374)*
 * Скопируйте mtools.amx в папку filterscripts
