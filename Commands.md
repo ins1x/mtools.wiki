@@ -24,8 +24,9 @@ Type /cmds to show list of available commands
 * /jetpack /jp - take jetpack
 * /fly - fly like superman (surfly)
 * /jump - jump forward
-* /dive - skydiving
+* /dive [height] - skydiving
 * /hud - show/hide all textdraws
+* /drunk [level]- set player drunk level
 
 ## Vehicle commands:
 * /v [modelid]- spawn new test vehicle 
@@ -34,6 +35,7 @@ Type /cmds to show list of available commands
 * /flip - put the transport on wheels
 * /lights - turn on/off ligths
 * /wheels - wheels selection
+* /hydraulics - install hydraulics
 * /vehrepair - repair vehicle
 * /vehcolor [color1] [color2] - change vehicle color
 * /removepaintjob - remove current vehicle paintjob
