@@ -1,6 +1,12 @@
 **Welcome to the mtools wiki!**
 ![logo](https://github.com/ins1xpub/mtools/blob/master/img/logo_mtools.png)
 
+# About 
+MTOOLS is a filterscript that complements Texture Studio and provides a classic dialog interface with basic map editor functionality.
+
+MTOOLS appeared as a result of the fact that I was missing some basic functions in Texture Studio, their list was replenished \
+and the idea of ​​merging into one filterscript came up. The task of mtools is to provide more functions to mappers for more flexible work.
+
 # Installation:
 * Install latest version *[Texture Studio](https://vk.com/tip_mapper?w=page-89889560_49251374)*
 * Copy the [mtools.amx](https://github.com/ins1x/mtools/tree/master/mtools-demo) file to the filterscripts folder
