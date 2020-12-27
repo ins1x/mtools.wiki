@@ -1,16 +1,21 @@
 # Commands
 Type /cmds to show list of available commands
-## Basic commands:
+## Basic:
 * /mtools - open mtools main menu
 * /time - set global time
 * /weather - set global weather
 * /day - set time 9:00
 * /night - set time 21:00
+
+## Position:
 * /respawn - respawn player
 * /freeze - freeze player
 * /unfreeze- unfreeze player
+* /cpos /coords - current player position detalis
+* /spos /lpos - save/load player position
+* /tpc - teleport by coordinates
 
-## Editor commands:
+## Editor:
 * /map - open map edit dialog
 * /new - open new item dialog
 * /edit - open edit dialog
@@ -20,7 +25,7 @@ Type /cmds to show list of available commands
 * /nearest - show the nearest object
 * /mapinfo - load info about map from db file
 
-## Special commands:
+## Special:
 * /jetpack /jp - take jetpack
 * /fly - fly like superman (surfly)
 * /jump - jump forward
@@ -28,7 +33,7 @@ Type /cmds to show list of available commands
 * /hud - show/hide all textdraws
 * /drunk [level]- set player drunk level
 
-## Vehicle commands:
+## Vehicle:
 * /v [modelid]- spawn new test vehicle 
 * /av- vehicle settings menu
 * /vae - vehicle attach editor
@@ -40,7 +45,7 @@ Type /cmds to show list of available commands
 * /vehcolor [color1] [color2] - change vehicle color
 * /removepaintjob - remove current vehicle paintjob
 
-## Camera commands:
+## Camera:
 * /cam - open cam settings menu
 * /fixcam - restore default camera position
 * /flymode - camera flight mode
