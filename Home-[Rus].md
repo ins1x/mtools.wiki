@@ -21,9 +21,8 @@ plugins crashdetect sscanf streamer filemanager
 
 ### Требования
 * SA:MP 0.3.7 R2 server либо выше (DL не поддерживается)
-* [Incognito Streamer plugin v 2.7.2](https://github.com/samp-incognito/samp-streamer-plugin/releases/tag/v2.7.2)
+* [Incognito Streamer plugin v 2.7+](https://github.com/samp-incognito/samp-streamer-plugin/releases/tag/v2.7.2)
 * **mtools** работает с Texture Studio 2.0 и выше
-> Поддержка нового стримера version 2.9.4 будет реализована позже.
 
 # Как использовать:
 * Запустите Texture Studio через samp-server.exe
