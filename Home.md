@@ -4,9 +4,6 @@
 # About 
 MTOOLS is a filterscript that complements Texture Studio and provides a classic dialog interface with basic map editor functionality.
 
-MTOOLS appeared as a result of the fact that I was missing some basic functions in Texture Studio, their list was replenished \
-and the idea of ​​merging into one filterscript came up. The task of mtools is to provide more functions to mappers for more flexible work.
-
 # Installation:
 * Install latest version *[Texture Studio](https://vk.com/tip_mapper?w=page-89889560_49251374)*
 * Copy the [mtools.amx](https://github.com/ins1x/mtools/tree/master/mtools-demo) file to the filterscripts folder
@@ -17,11 +14,6 @@ filterscripts tstudio mtools
 plugins crashdetect sscanf streamer filemanager
 ```
 Note: mtools is connected after tstudio (filterscripts tstudio mtools)
-
-### Requirements
-* SA:MP 0.3.7 R2 server or highter (DL not supported now)
-* [Incognito Streamer plugin v 2.7+](https://github.com/samp-incognito/samp-streamer-plugin/releases/tag/v2.7.2)
-* **mtools** works with Texture Studio 2.0 and above
 
 # How to use:
 * Run Texture Studio via samp-server.exe
