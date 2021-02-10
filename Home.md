@@ -4,7 +4,10 @@
 # About 
 MTOOLS is a filterscript that complements Texture Studio and provides a classic dialog interface with basic map editor functionality.
 
-# Installation:
+### Fast installation
+* Download a ready snapshot with [Texture Studio 2.1 RU + mtools 0.3.20](https://drive.google.com/file/d/1XD8O2OWmQSAjqvhN5C5Vq1PGTi6EPF8q/view?usp=sharing) 
+* Unpack archive and run samp-server.exe, connect to localhost in client
+### Manual installation
 * Install latest version *[Texture Studio](https://vk.com/tip_mapper?w=page-89889560_49251374)*
 * Copy the [mtools.amx](https://github.com/ins1x/mtools/tree/master/mtools-demo) file to the filterscripts folder
 * Create /scriptfiles/mtools folder
@@ -24,5 +27,3 @@ Note: mtools is connected after tstudio (filterscripts tstudio mtools)
 
 ### Commands
 [List of available commands](https://github.com/ins1x/mtools/wiki/Commands)
-### Rcon
-To make mtools only rcon available, create an empty rcon.txt test file in _/scriptfiles/mtools_
