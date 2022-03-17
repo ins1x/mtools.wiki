@@ -6,7 +6,7 @@ Mtools дает мапперам больше возможностей для п
 
 # Установка:
 ### Автоматическая установка
-* Скачайте готовую сборку на базе [Texture Studio 2.1 RU + mtools 0.3.20](https://drive.google.com/file/d/1XD8O2OWmQSAjqvhN5C5Vq1PGTi6EPF8q/view?usp=sharing)
+* Скачайте готовую сборку на базе [Texture Studio 2.1 + mtools](https://drive.google.com/file/d/1_bN9u0y4VgE7pq7dgx_BI_u36dQqQxlT/view?usp=sharing)
 * Распакуйте архив в удобное место и запустите samp-server.exe, подключитесь к localhost в клиенте
 ### Ручная установка:
 * Установите последнюю версию *[Texture Studio](https://vk.com/tip_mapper?w=page-89889560_49251374)*
