@@ -1,10 +1,9 @@
 ![logo](https://github.com/ins1xpub/mtools/blob/master/img/logo_mtools.png)
 
 # Friendly Asked Questions (FAQ)
-_English version will be added later._ 
 
 Q: Как установить mtools  
-A: Процесс установки описан в [Wiki на русском](https://github.com/ins1x/mtools/wiki/Home-%5BRus%5D/)
+A: Процесс установки описан в [README](https://github.com/ins1x/mtools/blob/master/README.md)
 
 Q: Где посмотреть список доступных команд?  
 A: [Полный список доступных команд](https://github.com/ins1x/mtools/wiki/Commands)
@@ -22,4 +21,15 @@ A: mtools работает корректно с версией Texture Studio 2
 Так же должен быть плагин [Incognito Streamer plugin v2.7 - 2.9.4](https://github.com/samp-incognito/samp-streamer-plugin/releases).  
 
 Q: Почему функции mtools не были сразу добавлены в Texture Studio 2.0 RUS  
-A: Исходников этой версии нигде нет, а версия 1.9 сильно устарела
+A: Исходников этой версии нигде нет, а версия 1.9 сильно устарела  
+
+Q: Что такое mtools, является ли он полноценным редактором карт?  
+A: mtools - это filterscript, который дополняет Texture Studio и предоставляет классический диалоговый интерфейс.  
+mtools дает мапперам больше возможностей для повышения производительности. mtools является скриптом дополняющим и расширяющим возможности Texture Studio, и не является самодостаточным редактором карт  
+
+Q: Где найти документацию по Texture Studio  
+A: На [официальном wiki](https://github.com/Crayder/Texture-Studio/wiki/Using-Texture-Studio) Texture Studio либо на [MappingWiki](https://bitbucket.org/1nsanemapping/mappingwiki/wiki/Home)  
+
+---
+
+![](https://icons.iconarchive.com/icons/marcus-roberto/google-play/16/Google-Translate-icon.png)[Translate page to English](https://github-com.translate.goog/ins1x/mtools/wiki/FAQ?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=ru) 
