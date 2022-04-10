@@ -13,7 +13,7 @@ A: Создайте пустой файл rcon.txt в папке _/scriptfiles/m
 
 Q: Почему 3Dтексты, Актеры и пикапы не сохраняются в общую базу данных карты?  
 A: Этих функций не было в TextureStudio и они являются дополнительными. 
-В текущей версии mtools мы не имеем прямого доступа к базе данных карты. 
+В текущей версии mtools нет прямого доступа к базе данных карты. 
 Вы можете экспортировать перед выходом нужные вам объекты в текстовый файл.
 
 Q: Я скачал оригинальную версию Texture Studio 1.9 но mtools не работает  
@@ -29,6 +29,10 @@ mtools дает мапперам больше возможностей для п
 
 Q: Где найти документацию по Texture Studio  
 A: На [официальном wiki](https://github.com/Crayder/Texture-Studio/wiki/Using-Texture-Studio) Texture Studio либо на [MappingWiki](https://bitbucket.org/1nsanemapping/mappingwiki/wiki/Home)  
+
+Q: Где хранятся сохраненные карты?  
+A: Как по-умолчанию в Texture Studio _/scriptfiles/tstudio/exportmaps_  
+
 
 ---
 
