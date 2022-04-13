@@ -33,8 +33,8 @@ A: На [официальном wiki](https://github.com/Crayder/Texture-Studio/
 Q: Где хранятся сохраненные карты?  
 A: Как по-умолчанию в Texture Studio _/scriptfiles/tstudio/exportmaps_  
 
-Q: Где посмотреть список изменений в доработанной версии Texture Studio 2.0?
-A: https://vk.com/topic-89889560_32414820
+Q: Где посмотреть список изменений в доработанной версии Texture Studio 2.0?  
+A: https://vk.com/topic-89889560_32414820  
 
 ---
 
