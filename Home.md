@@ -5,7 +5,7 @@ See our new project **[Mappingwiki](https://bitbucket.org/1nsanemapping/mappingw
 MTOOLS is a filterscript that complements Texture Studio and provides a classic dialog interface with basic map editor functionality.
 
 ### Fast installation
-* Download a ready snapshot with [Texture Studio 2.1 + mtools](https://drive.google.com/file/d/1_bN9u0y4VgE7pq7dgx_BI_u36dQqQxlT/view?usp=sharing) 
+* Download a ready snapshot with [Texture Studio 2.1 + mtools](https://drive.google.com/file/d/1y-4jfvl5EpzH5FeN2Hji62NBIB88rMkv/view?usp=sharing) 
 * Unpack archive and run samp-server.exe, connect to localhost in client
 ### Manual installation
 * Install latest version *[Texture Studio](https://vk.com/tip_mapper?w=page-89889560_49251374)*
