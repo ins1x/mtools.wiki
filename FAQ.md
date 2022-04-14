@@ -2,6 +2,10 @@
 
 # Friendly Asked Questions (FAQ)
 
+Q: Что такое mtools, является ли он полноценным редактором карт?  
+A: mtools - это filterscript, который дополняет Texture Studio и предоставляет классический диалоговый интерфейс.  
+mtools дает мапперам больше возможностей для повышения производительности. mtools является скриптом дополняющим и расширяющим возможности Texture Studio, и не является самодостаточным редактором карт 
+
 Q: Как установить mtools  
 A: Процесс установки описан в [README](https://github.com/ins1x/mtools/blob/master/README.md)
 
@@ -20,13 +24,6 @@ Q: Я скачал оригинальную версию Texture Studio 1.9 но
 A: mtools работает корректно с версией Texture Studio 2.0 и выше. 
 Так же должен быть плагин [Incognito Streamer plugin v2.7 - 2.9.4](https://github.com/samp-incognito/samp-streamer-plugin/releases).  
 
-Q: Почему функции mtools не были сразу добавлены в Texture Studio 2.0 RUS  
-A: Исходников этой версии нигде нет, а версия 1.9 сильно устарела  
-
-Q: Что такое mtools, является ли он полноценным редактором карт?  
-A: mtools - это filterscript, который дополняет Texture Studio и предоставляет классический диалоговый интерфейс.  
-mtools дает мапперам больше возможностей для повышения производительности. mtools является скриптом дополняющим и расширяющим возможности Texture Studio, и не является самодостаточным редактором карт  
-
 Q: Где найти документацию по Texture Studio  
 A: На [официальном wiki](https://github.com/Crayder/Texture-Studio/wiki/Using-Texture-Studio) Texture Studio либо на [MappingWiki](https://bitbucket.org/1nsanemapping/mappingwiki/wiki/Home)  
 
@@ -35,6 +32,9 @@ A: Как по-умолчанию в Texture Studio _/scriptfiles/tstudio/export
 
 Q: Где посмотреть список изменений в доработанной версии Texture Studio 2.0?  
 A: https://vk.com/topic-89889560_32414820  
+
+Q: Если mtools предоставляет интерфейс на диалогах, значит ли это что стандартный отключен?  
+A: Стандартный интерфейс по-прежнему работает, вызов меню mtools можно настроить на удобную клавишу  
 
 ---
 
