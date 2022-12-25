@@ -1,5 +1,3 @@
-See our new project **[Mappingwiki](https://bitbucket.org/1nsanemapping/mappingwiki/wiki/Home)** :bookmark:
-![logo](https://github.com/ins1xpub/mtools/blob/master/img/logo_mtools.png)
 
 # About 
 MTOOLS is a filterscript that complements Texture Studio and provides a classic dialog interface with basic map editor functionality.
