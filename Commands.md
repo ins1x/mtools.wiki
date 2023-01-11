@@ -36,7 +36,6 @@ Type /cmds to show list of available commands
 ## Vehicle:
 * /v [modelid]- spawn new test vehicle 
 * /av- vehicle settings menu
-* /vae - vehicle attach editor
 * /flip - put the transport on wheels
 * /lights - turn on/off ligths
 * /wheels - wheels selection
