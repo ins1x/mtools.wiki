@@ -20,10 +20,6 @@ A: Этих функций не было в TextureStudio и они являют
 В текущей версии mtools нет прямого доступа к базе данных карты. 
 Вы можете экспортировать перед выходом нужные вам объекты в текстовый файл.
 
-Q: Я скачал оригинальную версию Texture Studio 1.9 но mtools не работает  
-A: mtools работает корректно с версией Texture Studio 2.0 и выше. 
-Так же должен быть плагин [Incognito Streamer plugin v2.7 - 2.9.4](https://github.com/samp-incognito/samp-streamer-plugin/releases).  
-
 Q: Где найти документацию по Texture Studio  
 A: На [официальном wiki](https://github.com/Crayder/Texture-Studio/wiki/Using-Texture-Studio) Texture Studio либо на [MappingWiki](https://bitbucket.org/1nsanemapping/mappingwiki/wiki/Home)  
 
