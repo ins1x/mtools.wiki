@@ -4,9 +4,6 @@
 Mtools дает мапперам больше возможностей для повышения производительности.
 
 # Установка:
-### Автоматическая установка
-* Скачайте готовую сборку на базе [Texture Studio 2.1 + mtools](https://drive.google.com/file/d/1y-4jfvl5EpzH5FeN2Hji62NBIB88rMkv/view?usp=sharing)
-* Распакуйте архив в удобное место и запустите samp-server.exe, подключитесь к localhost в клиенте
 ### Ручная установка:
 * Установите последнюю версию *[Texture Studio](https://vk.com/tip_mapper?w=page-89889560_49251374)*
 * Скопируйте [mtools.amx](https://github.com/ins1x/mtools/tree/master/mtools-demo) в папку filterscripts
@@ -21,9 +18,8 @@ plugins crashdetect sscanf streamer filemanager
 Примечание: Подключайте mtools после tstudio (`filterscripts tstudio mtools`)
 
 ### Требования
-* [SA:MP 0.3.7 R2 server](https://www.sa-mp.com/download.php) либо выше (DL не поддерживается)
+* [SA:MP 0.3.7 server](https://www.sa-mp.com/download.php) (DL не поддерживается)
 * [Incognito Streamer plugin v 2.7+](https://github.com/samp-incognito/samp-streamer-plugin/releases/tag/v2.7.2)
-* **mtools** работает с [Texture Studio 2.0](https://vk.com/tip_mapper?w=page-89889560_49251374) и выше
 
 # Как использовать:
 * Запустите Texture Studio через samp-server.exe
