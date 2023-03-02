@@ -15,19 +15,11 @@ A: [Полный список доступных команд](https://github.co
 Q: Как сделать mtools доступным только для rcon?  
 A: Создайте пустой файл rcon.txt в папке _/scriptfiles/mtools_
 
-Q: Почему 3Dтексты, Актеры и пикапы не сохраняются в общую базу данных карты?  
-A: Этих функций не было в TextureStudio и они являются дополнительными. 
-В текущей версии mtools нет прямого доступа к базе данных карты. 
-Вы можете экспортировать перед выходом нужные вам объекты в текстовый файл.
-
 Q: Где найти документацию по Texture Studio  
 A: На [официальном wiki](https://github.com/Crayder/Texture-Studio/wiki/Using-Texture-Studio) Texture Studio либо на [MappingWiki](https://bitbucket.org/1nsanemapping/mappingwiki/wiki/Home)  
 
 Q: Где хранятся сохраненные карты?  
 A: Как по-умолчанию в Texture Studio _/scriptfiles/tstudio/exportmaps_  
-
-Q: Где посмотреть список изменений в доработанной версии Texture Studio 2.0?  
-A: https://vk.com/topic-89889560_32414820  
 
 Q: Если mtools предоставляет интерфейс на диалогах, значит ли это что стандартный отключен?  
 A: Стандартный интерфейс по-прежнему работает, вызов меню mtools можно настроить на удобную клавишу  
