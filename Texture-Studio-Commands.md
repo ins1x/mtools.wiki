@@ -59,7 +59,7 @@ Information from the official wiki: https://github.com/Crayder/Texture-Studio/wi
 	/gdelete - Delete all objects in your group
 	/editgroup - Start editing a group
 	/gox - /goy - /goz - Stardard group movement commands
-	/gox - /goy - /goz - Stardard group rotation commands
+	/grx - /gry - /grz - Stardard group rotation commands
 	/gaexport - Exports a group of objects to a attached object FS (Not yet completed)
 	/gprefab - Export a group of objects to a loadable prefab file
 	/prefabsetz - Set the load offset of a prefab file
