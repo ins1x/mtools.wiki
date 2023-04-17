@@ -1,5 +1,6 @@
 # Commands
 Type /cmds to show list of available commands
+
 ## Basic:
 * /mtools - open mtools main menu
 * /time - set global time
@@ -9,17 +10,17 @@ Type /cmds to show list of available commands
 
 ## Position:
 * /respawn - respawn player
-* /freeze - freeze player
-* /unfreeze- unfreeze player
+* /freeze(unfreeze) - freeze-unfreeze player
 * /cpos /coords - current player position detalis
-* /spos /lpos - save/load player position
 * /tpc - teleport by coordinates
 
 ## Editor:
 * /map - open map edit dialog
 * /new - open new item dialog
 * /edit - open edit dialog
+* /stop - stop edit
 * /oadd - add new object
+* /ocat - objects categories
 * /rot [rx] [ry] [rz] - rotate object
 * /pos [ox] [oy] [oz] - set object position
 * /nearest - show the nearest object
@@ -32,6 +33,7 @@ Type /cmds to show list of available commands
 * /dive [height] - skydiving
 * /hud - show/hide all textdraws
 * /drunk [level]- set player drunk level
+* /tplist - teleport list
 
 ## Vehicle:
 * /v [modelid]- spawn new test vehicle 
@@ -43,12 +45,17 @@ Type /cmds to show list of available commands
 * /vehrepair - repair vehicle
 * /vehcolor [color1] [color2] - change vehicle color
 * /removepaintjob - remove current vehicle paintjob
+* /avrespawn - Respawn all vehicles
+* /avrepair - Repair all vehicles
 
 ## Camera:
 * /cam - open cam settings menu
-* /fixcam - restore default camera position
 * /flymode - camera flight mode
 * /camera - take a photocamera
 * /firstperson - switch to first person view
 * /fixcam - fix the camera in one position
 * /retcam - returns the default position of the camera
+
+## Map commands:
+* /mapicon - set mapicon
+* /mapinfo - current map information
