@@ -1,1 +1,1 @@
-Copyright © 2022 [1nsanemapping](http://vk.com/1nsanemapping) Mozilla Public License 2.0
+Copyright © 2023 [1nsanemapping](http://vk.com/1nsanemapping) Mozilla Public License 2.0
