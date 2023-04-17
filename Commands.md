@@ -5,8 +5,9 @@ Type /cmds to show list of available commands
 * /mtools - open mtools main menu
 * /time - set global time
 * /weather - set global weather
-* /day - set time 9:00
-* /night - set time 21:00
+* /day(/night) - toggle 9 am/pm
+* /jetpack /jp - take jetpack
+* /hud - show/hide all textdraws
 
 ## Position:
 * /respawn - respawn player
@@ -27,13 +28,13 @@ Type /cmds to show list of available commands
 * /mapinfo - load info about map from db file
 
 ## Special:
-* /jetpack /jp - take jetpack
-* /fly - fly like superman (surfly)
+* /surfly - fly like superman (surfly)
 * /jump - jump forward
 * /dive [height] - skydiving
-* /hud - show/hide all textdraws
 * /drunk [level]- set player drunk level
 * /tplist - teleport list
+* /update - update streamer
+* /gametext - gametext demo
 
 ## Vehicle:
 * /v [modelid]- spawn new test vehicle 
