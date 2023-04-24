@@ -3,6 +3,9 @@
 # About 
 MTOOLS is a filterscript that complements Texture Studio and provides a classic dialog interface with basic map editor functionality.
 
+> The main menu is called by default on ALT (Can be changed in the settings)\
+For the list of all server commands and features type /help
+
 - [Friendly Asked Questions (FAQ)](https://github.com/ins1x/mtools/wiki/FAQ)
 - [Home](https://github.com/ins1x/mtools/wiki) [[RUS](https://github.com/ins1x/mtools/wiki/Home-%5BRus%5D)]
 - [Commands mtools](https://github.com/ins1x/mtools/wiki/Commands)
