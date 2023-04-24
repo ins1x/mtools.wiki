@@ -21,3 +21,18 @@ A: As default in Texture Studio _/scriptfiles/tstudio/exportmaps_
 Q: If mtools provides an interface on dialogs, does this mean that the standard interface is disabled?  
 A: The standard interface still works, the mtools menu call can be configured with a convenient key  
 
+Q: Where can I find previous versions of the streamer plugin  
+A: On official github [releases](https://github.com/samp-incognito/samp-streamer-plugin/releases)  
+
+## Errors/Bugs/Problems
+
+**Error: Function not registered: 'FunctionName' or [debug] Run time error 19: "File or function is not found"**
+
+So you either have not connected the streamer plugin.  
+Check server.cfg file plugins section, and plugins folder at TextureStudio main folder.  
+Streamer plugin setup instructions https://github.com/samp-incognito/samp-streamer-plugin/wiki.  
+
+**Streamer plugin: FunctionName: Expecting 8 parameter(s), but found 9.**
+Your version of the streamer plugin does not match the version of the include file.
+You need to recompile it, for your current version of the streamer. 
+
