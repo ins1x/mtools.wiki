@@ -3,4 +3,4 @@
 [Commands TextureStudio](https://github.com/ins1x/mtools/wiki/Texture-Studio-Commands)\
 [TextureStudio Guide](https://github.com/Crayder/Texture-Studio/wiki/Using-Texture-Studio)\
 [Streamer Natives](https://github.com/samp-incognito/samp-streamer-plugin/wiki/Natives)\
-[FАQ](https://github.com/ins1x/mtools/wiki/FAQ)
+[Friendly Asked Questions (FAQ)](https://github.com/ins1x/mtools/wiki/FAQ)
