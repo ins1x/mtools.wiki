@@ -37,14 +37,3 @@ You need to recompile it, for your current version of the streamer.
 
 **Q: After entering the /mtexture command and others to work with textures, the main mtools menu does not open**  
 A: Press (C + KEY_WALK) and menu it will work again. (Default: KEY_WALK = ALT)  
-
-## Texture Studio versions
-
-Texture Studio 2.0 and 2.1 have only support Russian language, and provided without source code (unnoficial builds)  
-Texture Studio 2.0 use old streamer [version 2.7.2 (TS 2.0 RU)](https://github.com/samp-incognito/samp-streamer-plugin/releases/tag/v2.7.2)  
-Official Texture Studio 1.9 use new streamer [version 2.9.4 (TS 1.9 EN)](https://github.com/samp-incognito/samp-streamer-plugin/releases/tag/v2.9.4)  
-
-- [SA:MP Texture Studio 2.1 RUS + mtools](https://drive.google.com/file/d/1y-4jfvl5EpzH5FeN2Hji62NBIB88rMkv/view?usp=sharing)
-- [SA:MP Texture Studio 2.0 RUS](https://vk.com/@tip_mapper-texture-studio-20-rus)
-- [SA:MP Texture Studio 1.9 (original)](https://github.com/Pottus/Texture-Studio)  
-- [CR:MP Texture Studio v1.5](https://drive.google.com/file/d/1SZhzQ5jD0-ctlgXKPqj-bBrv6-J9yxki/view)
