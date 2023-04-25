@@ -2,7 +2,7 @@
 
 **MTOOLS** is a filterscript that complements Texture Studio and provides a classic dialog interface with basic map editor functionality.
 
-### Interface
+## Interface
 
 Texture Studio has an actual UI, which can be enabled by pressing Sprint while in the flymode or the No ('N') key while not in flymode. It has almost all the options available to you via commands, but some features are actually easier to use via the UI - and some are possible only via the UI.
 It really depends on how one likes to work. Some prefer commands and some prefer buttons, Texture Studio can satisfy both.
@@ -12,13 +12,50 @@ The main menu is called by default on ALT (Can be changed in the settings)
 
 ![](https://github.com/ins1xpub/mtools/blob/master/img/main_menu.jpg)
 
-#### Creating and editing an object
+### Creating and editing an object
 
 After selecting an object, for example via /csel or a hotkey C, the object editing menu opens.  
 
 ![](https://github.com/ins1xpub/mtools/blob/master/img/edit_menu_demo.jpg) 
 
-> For the list of all server commands and features type /help
+### Commands
+
+For the list of [Mtools commands](https://github.com/ins1x/mtools/wiki/Commands) and features type /help  
+For the list of [TextureStudio commands](https://github.com/Crayder/Texture-Studio/wiki/All-Commands) type /thelp  
+
+### Controls and keyboard shortcuts
+
+Mtools keyboard shortcuts:  
+ **ALT** - opens the map editor menu  
+ **Escape** - to exit the editor, or object selection  
+ **Space** - to rotate the camera while editing  
+In the car:
+ **2** - autotuning  
+
+Texture Studio keyboard shortcuts:  
+ Open the menu in flymode - **Shift** in normal mode - **N** 
+
+With the texture selection mode enabled /mtextures  
+press Alt and the texture will stand on the object  
+In flymode to scroll through textures:  
+ down - hold **F+Num4**  
+ up - hold **F+Num6**  
+ page left - **Num4**  
+ page to the right - **Num6**  
+
+Flipping textures is not in /flymode:  
+ down - **H**  
+ up - **Y** 
+ page left - **Num4 ** 
+ page to the right - **Num6** 
+
+Add texture to theme:  
+ in the flymode, when the /csel command is entered, a **SPACE**  
+ in normal mode, a **SPACE + RMB** 
+
+With /editobject enabled, press **Alt** and the object with is copied.  
+Copy object properties to clipboard - **H+LMB** by object  
+Paste object properties from the clipboard - **Alt+LMB** on the object.
 
 ### Texture Studio versions
 
@@ -30,7 +67,7 @@ Official Texture Studio 1.9 use new streamer [version 2.9.4 (TS 1.9 EN)](https:/
 - [SA:MP Texture Studio 2.0 RUS](https://vk.com/@tip_mapper-texture-studio-20-rus)
 - [SA:MP Texture Studio 1.9 (original)](https://github.com/Pottus/Texture-Studio)  
 
-### Useful resources
+## Useful resources
 - [Friendly Asked Questions (FAQ)](https://github.com/ins1x/mtools/wiki/FAQ)
 - [Commands mtools](https://github.com/ins1x/mtools/wiki/Commands)
 - [Commands TextureStudio](https://github.com/ins1x/mtools/wiki/Texture-Studio-Commands)
