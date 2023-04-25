@@ -2,8 +2,6 @@
 
 **MTOOLS** is a filterscript that complements Texture Studio and provides a classic dialog interface with basic map editor functionality.
 
-For the list of all server commands and features type /help
-
 ### Interface
 
 Texture Studio has an actual UI, which can be enabled by pressing Sprint while in the flymode or the No ('N') key while not in flymode. It has almost all the options available to you via commands, but some features are actually easier to use via the UI - and some are possible only via the UI.
@@ -13,6 +11,14 @@ MTOOLS provides a classic dialog interface that is more familiar to fans of in-g
 The main menu is called by default on ALT (Can be changed in the settings)
 
 ![](https://github.com/ins1xpub/mtools/blob/master/img/main_menu.jpg)
+
+#### Creating and editing an object
+
+After selecting an object, for example via /csel or a hotkey C, the object editing menu opens.  
+
+![](https://github.com/ins1xpub/mtools/blob/master/img/edit_menu_demo.jpg) 
+
+> For the list of all server commands and features type /help
 
 ### Texture Studio versions
 
