@@ -2,6 +2,21 @@
 
 **MTOOLS** is a filterscript that complements Texture Studio and provides a classic dialog interface with basic map editor functionality.
 
+## Features
+
+* Classic dialog interface 
+* Support for two languages English and Russian
+* Hotkeys can be reassigned in the settings
+* Can use different camera control modes (firstperson, fix at vehicle or object)  
+* Additional functions for transport (tuning, aurorepair, auto NOS refill)
+* Calling the test machine by id /v [id] or by list
+* Special functions for working with objects (hiding objets, distance and duplicates search)
+* Quick edit menu (/edit)
+* Special modes(surfly, speed boost, super jump)
+* Information about objects in the stream area and fps of the player
+* Hiding all radar textdrives and hood elements (/hud)
+* Information about objects and vehicles in flight mode
+
 ## Interface
 
 Texture Studio has an actual UI, which can be enabled by pressing Sprint while in the flymode or the No ('N') key while not in flymode. It has almost all the options available to you via commands, but some features are actually easier to use via the UI - and some are possible only via the UI.
