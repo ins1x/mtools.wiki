@@ -18,6 +18,12 @@ After selecting an object, for example via /csel or a hotkey C, the object editi
 
 ![](https://github.com/ins1xpub/mtools/blob/master/img/edit_menu_demo.jpg) 
 
+### Map
+
+As default maps saved in Texture Studio folder /scriptfiles/tstudio/exportmaps  
+
+![](https://github.com/ins1xpub/mtools/blob/master/img/map_menu_demo.jpg) 
+
 ### Commands
 
 For the list of [Mtools commands](https://github.com/ins1x/mtools/wiki/Commands) and features type /help  
@@ -46,7 +52,7 @@ In flymode to scroll through textures:
 Flipping textures is not in /flymode:  
  down - **H**  
  up - **Y** 
- page left - **Num4 ** 
+ page left - **Num4** 
  page to the right - **Num6** 
 
 Add texture to theme:  
