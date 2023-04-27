@@ -100,8 +100,6 @@ Official Texture Studio 1.9 use new streamer [version 2.9.4 (TS 1.9 EN)](https:/
 
 ## Useful resources
 - [Friendly Asked Questions (FAQ)](https://github.com/ins1x/mtools/wiki/FAQ)
-- [Commands mtools](https://github.com/ins1x/mtools/wiki/Commands)
-- [Commands TextureStudio](https://github.com/ins1x/mtools/wiki/Texture-Studio-Commands)
 - [TextureStudio Guide](https://github.com/Crayder/Texture-Studio/wiki/Using-Texture-Studio)
 - [Streamer Natives](https://github.com/samp-incognito/samp-streamer-plugin/wiki/Natives)
 - [Catalog of object models GTA:SA и SA:MP](https://dev.prineside.com/gtasa_samp_model_id/)
