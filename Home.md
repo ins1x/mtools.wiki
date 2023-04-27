@@ -29,6 +29,16 @@ The main menu is called by default on ALT (Can be changed in the settings)
 
 ### Creating and editing an object
 
+Object creation is really simple. You can do it in two ways:
+
+Classic Texture Studio commands:  
+- /cobject [object ID] it will immediately create the object you want to create  
+- /osearch [text], which allows you to search for an object by its name  
+
+Mtools way:
+- /oadd, creates an object and immediately starts editing mode  
+- /ocat, find an object by category  
+
 After selecting an object, for example via /csel or a hotkey C, the object editing menu opens.  
 
 ![](https://github.com/ins1xpub/mtools/blob/master/img/edit_menu_demo.jpg) 
