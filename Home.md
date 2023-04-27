@@ -32,12 +32,12 @@ The main menu is called by default on ALT (Can be changed in the settings)
 Object creation is really simple. You can do it in two ways:
 
 Classic Texture Studio commands:  
-- /cobject [object ID] it will immediately create the object you want to create  
-- /osearch [text], which allows you to search for an object by its name  
+- **/cobject [object ID]** it will immediately create the object you want to create  
+- **/osearch [text]** which allows you to search for an object by its name  
 
 Mtools way:
-- /oadd, creates an object and immediately starts editing mode  
-- /ocat, find an object by category  
+- **/oadd** creates an object and immediately starts editing mode  
+- **/ocat** find an object by category  
 
 After selecting an object, for example via /csel or a hotkey C, the object editing menu opens.  
 
@@ -45,7 +45,14 @@ After selecting an object, for example via /csel or a hotkey C, the object editi
 
 ### Map
 
-As default maps saved in Texture Studio folder /scriptfiles/tstudio/exportmaps  
+You can easily move around the map by using the command **/flymode**, or **/surlfy** to fly like superman. 
+
+- **/newmap** Creates a new map with a name of your choice
+- **/loadmap** Loads an existing map from a texture studio .db file 
+- **/importmap** Imports a map using a code that already exists from textfile
+
+Default folder to importing maps from other editors **/scriptfiles/tstudio/ImportMaps**  
+As default maps saved in Texture Studio folder **/scriptfiles/tstudio/ExportMaps**  
 
 ![](https://github.com/ins1xpub/mtools/blob/master/img/map_menu_demo.jpg) 
 
