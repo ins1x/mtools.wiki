@@ -1,4 +1,4 @@
-![logo](https://github.com/ins1xpub/mtools/blob/master/img/logo_mtools.png)
+![logo](https://i.imgur.com/Cq7GYf9.png)
 
 **MTOOLS** is a filterscript that complements Texture Studio and provides a classic dialog interface with basic map editor functionality.
 
@@ -25,7 +25,7 @@ It really depends on how one likes to work. Some prefer commands and some prefer
 MTOOLS provides a classic dialog interface that is more familiar to fans of in-game mapping
 The main menu is called by default on ALT (Can be changed in the settings)
 
-![](https://github.com/ins1xpub/mtools/blob/master/img/main_menu.jpg)
+![](https://i.imgur.com/murhGz1.jpg)
 
 ### Creating and editing an object
 
@@ -41,7 +41,7 @@ Mtools way:
 
 After selecting an object, for example via /csel or a hotkey C, the object editing menu opens.  
 
-![](https://github.com/ins1xpub/mtools/blob/master/img/edit_menu_demo.jpg) 
+![](https://i.imgur.com/iZAM6Qo.jpg) 
 
 ### Map
 
@@ -54,7 +54,7 @@ You can easily move around the map by using the command **/flymode**, or **/surl
 Default folder to importing maps from other editors **/scriptfiles/tstudio/ImportMaps**  
 As default maps saved in Texture Studio folder **/scriptfiles/tstudio/ExportMaps**  
 
-![](https://github.com/ins1xpub/mtools/blob/master/img/map_menu_demo.jpg) 
+![](https://i.imgur.com/jOQVCZa.jpg) 
 
 ### Commands
 
