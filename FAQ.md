@@ -1,4 +1,4 @@
-![logo](https://github.com/ins1xpub/mtools/blob/master/img/logo_mtools.png)
+![logo](https://i.imgur.com/Cq7GYf9.png)
 
 # Friendly Asked Questions (FAQ)
 
