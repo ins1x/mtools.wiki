@@ -122,3 +122,4 @@ Official Texture Studio 1.9 use new streamer [version 2.9.4 (TS 1.9 EN)](https:/
 - [GTA Map Converter](http://gtamap.delux-host.com/converter/old/)
 - [All textures in GTA:SA](https://textures.xyin.ws/?page=textures)  
 - [Prefabs for TextureStudio](https://vk.com/prefabs_for)  
+- [Texture Studio Video Introduction](https://www.youtube.com/watch?v=yk9oKoRJdds)  
