@@ -56,6 +56,13 @@ As default maps saved in Texture Studio folder **/scriptfiles/tstudio/ExportMaps
 
 ![](https://i.imgur.com/jOQVCZa.jpg) 
 
+### Settings
+
+All mtools and texture studio settings available in **/settings**  
+You can change interface settings, hotkeys, binds and more.  
+
+![](https://i.imgur.com/waOfOYC.jpg)
+
 ### Commands
 
 For the list of [Mtools commands](https://github.com/ins1x/mtools/wiki/Commands) and features type /help  
