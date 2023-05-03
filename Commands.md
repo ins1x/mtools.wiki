@@ -1,3 +1,5 @@
+![logo](https://i.imgur.com/Cq7GYf9.png)
+
 # Commands
 Type /cmds to show list of available commands
 
