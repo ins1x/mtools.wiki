@@ -13,4 +13,10 @@
 
 — **Pay attention to the placement of objects**. There are various placement techniques symmetrical, asymmetric, checkerboard, circular, etc. For visual convenience and symmetrical placement of objects, the lower layer can be repainted into a texture with a grid (or use object 19552 for example)
 
+— **Carefully select objects and do not forget about lighting**. Some objects under artificial lighting become unnaturally bright or have strange shadows on them. For example, object 18981, if the skin becomes darker on it. (Fixed lighting of samp objects) Keep in mind that the same texture may look different on different objects.
+
+— **Avoid duplicates and multiple objects at one point**. Carefully arrange the objects, do not leave extra copies of the same objects, especially pay attention to the walls of the interiors. Many editors allow you to search for duplicates automatically, but if this is not the case, poolsRender will help you.
+
+— **Joints and textures should not flicker or ripple**, especially it is worth paying attention to the joints of objects. If you place objects nearby, then you can move the object slightly to the side, or lower and avoid such an unpleasant effect. (Many mistakenly believe that flickr will eliminate this flicker — no plug-ins do not solve the problem of poorly interconnected objects)
+
 Instead of concluding, I would like to note that recommendations should not be taken as a rule that applies to any situation. You determine what and how you will do, I just focused your attention on some nuances of mapping.
