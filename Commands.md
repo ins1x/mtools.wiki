@@ -24,6 +24,9 @@ Type /cmds to show list of available commands
 * /stop - stop edit
 * /oadd - add new object
 * /ocat - objects categories
+* /oshow - show current object
+* /ohide - hide current object
+* /untexture - reset all object textures
 * /rot [rx] [ry] [rz] - rotate object
 * /pos [ox] [oy] [oz] - set object position
 * /nearest - show the nearest object
